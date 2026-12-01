@@ -35,7 +35,7 @@
         <p>
           <strong>24</strong> public repos<br/>
           <strong>25</strong> stars<br/>
-          <strong>499</strong> contributions (1y)<br/>
+          <strong>503</strong> contributions (1y)<br/>
           <strong>7</strong> followers
         </p>
       </td>
