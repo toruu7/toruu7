@@ -34,8 +34,8 @@
         <p><code>LIVE SIGNAL</code></p>
         <p>
           <strong>24</strong> public repos<br/>
-          <strong>28</strong> stars<br/>
-          <strong>644</strong> contributions (1y)<br/>
+          <strong>29</strong> stars<br/>
+          <strong>649</strong> contributions (1y)<br/>
           <strong>8</strong> followers
         </p>
       </td>
