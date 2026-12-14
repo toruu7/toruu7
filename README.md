@@ -34,9 +34,9 @@
         <p><code>LIVE SIGNAL</code></p>
         <p>
           <strong>24</strong> public repos<br/>
-          <strong>31</strong> stars<br/>
-          <strong>757</strong> contributions (1y)<br/>
-          <strong>8</strong> followers
+          <strong>32</strong> stars<br/>
+          <strong>762</strong> contributions (1y)<br/>
+          <strong>9</strong> followers
         </p>
       </td>
     </tr>
@@ -63,7 +63,7 @@
   <img src="assets/stack-dark.svg" width="100%" alt="Toru technology spectrum" />
 </picture>
 
-<p align="center"><sub>Python · Rust · Kotlin · Java · TypeScript · JavaScript · chosen for the work, not the trend</sub></p>
+<p align="center"><sub>Kotlin · Python · Rust · Java · TypeScript · JavaScript · chosen for the work, not the trend</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
@@ -83,7 +83,7 @@
   <img src="assets/heatmap-dark.svg" width="100%" alt="Toru contribution energy field" />
 </picture>
 
-<p align="center"><sub>1 day current streak · 88 active days</sub></p>
+<p align="center"><sub>2 day current streak · 89 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
