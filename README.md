@@ -35,7 +35,7 @@
         <p>
           <strong>24</strong> public repos<br/>
           <strong>32</strong> stars<br/>
-          <strong>762</strong> contributions (1y)<br/>
+          <strong>805</strong> contributions (1y)<br/>
           <strong>9</strong> followers
         </p>
       </td>
@@ -63,7 +63,7 @@
   <img src="assets/stack-dark.svg" width="100%" alt="Toru technology spectrum" />
 </picture>
 
-<p align="center"><sub>Kotlin · Python · Rust · Java · TypeScript · JavaScript · chosen for the work, not the trend</sub></p>
+<p align="center"><sub>Python · Kotlin · Rust · Java · TypeScript · JavaScript · chosen for the work, not the trend</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
@@ -83,7 +83,7 @@
   <img src="assets/heatmap-dark.svg" width="100%" alt="Toru contribution energy field" />
 </picture>
 
-<p align="center"><sub>2 day current streak · 89 active days</sub></p>
+<p align="center"><sub>4 day current streak · 91 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
