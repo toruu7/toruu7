@@ -35,7 +35,7 @@
         <p>
           <strong>24</strong> public repos<br/>
           <strong>32</strong> stars<br/>
-          <strong>829</strong> contributions (1y)<br/>
+          <strong>843</strong> contributions (1y)<br/>
           <strong>9</strong> followers
         </p>
       </td>
@@ -83,7 +83,7 @@
   <img src="assets/heatmap-dark.svg" width="100%" alt="Toru contribution energy field" />
 </picture>
 
-<p align="center"><sub>1 day current streak · 94 active days</sub></p>
+<p align="center"><sub>2 day current streak · 95 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
